@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mani Sundar Chollangi | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="hero">
+        <p class="kicker">Portfolio / Angular Engineer</p>
+        <h1>MANI SUNDAR CHOLLANGI</h1>
+        <p class="subtitle">
+          Angular Developer with 4 years of experience building enterprise-grade apps using Angular (v14-v16),
+          TypeScript, RxJS, and Angular Material.
+        </p>
+        <div class="contact-row">
+          <a href="mailto:chsundar999@gmail.com">chsundar999@gmail.com</a>
+          <span>|</span>
+          <a href="https://linkedin.com/in/manisundarch" target="_blank" rel="noopener">linkedin.com/in/manisundarch</a>
+        </div>
+        <div class="hero-actions">
+          <a class="btn" href="#resume">View Resume</a>
+          <a class="btn btn-secondary" href="#experience">Experience</a>
+        </div>
+      </header>
+
+      <section class="panel">
+        <div class="panel-header">
+          <h2>Summary (Pretext-style render)</h2>
+          <span class="tag">Canvas measured text layout</span>
+        </div>
+        <canvas id="intro-canvas" aria-label="Summary paragraph rendered on canvas"></canvas>
+      </section>
+
+      <section id="resume" class="section">
+        <h2>Technical Skills</h2>
+        <div class="skills-grid">
+          <article class="card">
+            <h3>Angular</h3>
+            <p>Angular 14-16, Angular CLI, Components, Modules, Routing, Lazy Loading, Route Guards, Interceptors.</p>
+          </article>
+          <article class="card">
+            <h3>State Management</h3>
+            <p>RxJS, Observables, NgRx, Signals.</p>
+          </article>
+          <article class="card">
+            <h3>UI / Styling</h3>
+            <p>Angular Material, SCSS, Bootstrap, Responsive UI.</p>
+          </article>
+          <article class="card">
+            <h3>Architecture & Tools</h3>
+            <p>REST APIs, CI/CD, Visual Studio, Cider, Git, GitHub, Critique, Rapid.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="experience" class="section">
+        <h2>Experience</h2>
+
+        <article class="timeline-item">
+          <div class="role-head">
+            <h3>Software Engineer · Cognizant (Google Client)</h3>
+            <span>Jan 2024 - Present</span>
+          </div>
+          <ul>
+            <li>Developed enterprise Angular apps for 4,000+ internal Google users.</li>
+            <li>Built reusable component libraries and dynamic forms, reducing engineering effort by 30%.</li>
+            <li>Implemented lazy loading, route guards, and API interceptors, improving load performance by 50%.</li>
+            <li>Reduced bundle size by 40% with tree-shaking, code splitting, and build optimizations.</li>
+            <li>Wrote Jasmine/Karma tests (90% coverage), cutting post-release bugs by 40%.</li>
+          </ul>
+        </article>
+
+        <article class="timeline-item">
+          <div class="role-head">
+            <h3>Jr. Software Engineer · Cognizant (Google Client)</h3>
+            <span>Nov 2022 - Jan 2024</span>
+          </div>
+          <ul>
+            <li>Built Angular components, custom pipes, and reactive forms for cross-browser/mobile compatibility.</li>
+            <li>Migrated legacy JavaScript modules to TypeScript for better maintainability and performance.</li>
+            <li>Implemented RxJS pagination, filtering, and debounce search for better data handling.</li>
+          </ul>
+        </article>
+
+        <article class="timeline-item">
+          <div class="role-head">
+            <h3>Programmer Analyst Trainee · Cognizant (Google Client)</h3>
+            <span>Nov 2021 - Nov 2022</span>
+          </div>
+          <ul>
+            <li>Assisted in developing internal Angular and TypeScript web applications for reviewers.</li>
+            <li>Built modular components and reusable services/directives to improve team reuse.</li>
+            <li>Participated in Agile ceremonies and collaborated through Git-based workflows.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="section split">
+        <article class="card">
+          <h2>Certifications</h2>
+          <ul>
+            <li>Google Associate Cloud Engineer Certified</li>
+            <li>AWS Certified Cloud Practitioner</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h2>Education</h2>
+          <p><strong>Aditya College of Engineering</strong>, Surampalem, Andhra Pradesh</p>
+          <p>Bachelor of Technology in Computer Science and Engineering (2017-2021)</p>
+        </article>
+      </section>
+    </main>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,8 @@
+{
+  "fontFamily": "Inter, system-ui, sans-serif",
+  "fontSize": 18,
+  "lineHeight": 30,
+  "padding": 20,
+  "canvasBackground": "#0f1831",
+  "textColor": "#ebf1ff"
+}

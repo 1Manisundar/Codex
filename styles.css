@@ -1,0 +1,168 @@
+:root {
+  --bg: #0b1020;
+  --surface: #121a32;
+  --surface-soft: #1a2544;
+  --text: #eef3ff;
+  --muted: #acbadf;
+  --accent: #8fffe3;
+  --border: #2a3761;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  background: radial-gradient(circle at top, #162147, var(--bg) 48%);
+  color: var(--text);
+}
+
+.page {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 2.7rem 1rem 3.5rem;
+}
+
+.kicker {
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font: 500 0.75rem/1.2 "IBM Plex Mono", monospace;
+}
+
+.hero h1 {
+  margin: 0.3rem 0;
+  font-size: clamp(2rem, 4.7vw, 3.6rem);
+  letter-spacing: -0.03em;
+}
+
+.subtitle {
+  color: var(--muted);
+  max-width: 70ch;
+  margin-bottom: 0.8rem;
+}
+
+.contact-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  color: var(--muted);
+}
+
+.contact-row a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 0.8rem;
+  margin-top: 1rem;
+}
+
+.btn {
+  display: inline-block;
+  text-decoration: none;
+  background: var(--accent);
+  color: #093126;
+  font-weight: 700;
+  border-radius: 0.6rem;
+  padding: 0.65rem 1rem;
+}
+
+.btn-secondary {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+
+.panel,
+.card,
+.timeline-item {
+  border: 1px solid var(--border);
+  background: linear-gradient(180deg, var(--surface), var(--surface-soft));
+  border-radius: 1rem;
+}
+
+.panel {
+  margin-top: 2rem;
+  padding: 1rem;
+}
+
+.panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.tag {
+  color: var(--accent);
+  font: 500 0.75rem "IBM Plex Mono", monospace;
+}
+
+#intro-canvas {
+  width: 100%;
+  margin-top: 0.7rem;
+  border-radius: 0.7rem;
+  border: 1px solid var(--border);
+}
+
+.section {
+  margin-top: 1.8rem;
+}
+
+.section h2 {
+  margin: 0 0 0.9rem;
+}
+
+.skills-grid {
+  display: grid;
+  gap: 0.8rem;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+}
+
+.card {
+  padding: 1rem;
+}
+
+.card p,
+.timeline-item li {
+  color: var(--muted);
+}
+
+.timeline-item {
+  padding: 1rem;
+  margin-bottom: 0.9rem;
+}
+
+.role-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: baseline;
+}
+
+.role-head h3 {
+  margin: 0;
+}
+
+.role-head span {
+  color: var(--accent);
+  font: 500 0.8rem "IBM Plex Mono", monospace;
+  white-space: nowrap;
+}
+
+.split {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 0.9rem;
+}
+
+@media (max-width: 640px) {
+  .role-head {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
